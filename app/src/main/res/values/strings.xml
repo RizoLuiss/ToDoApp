@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">MyToDoApp</string>
+    <string name="widget_description">Widget de lista de tareas</string>
+    <string name="widget_pending_tasks">%d pendientes</string>
+    <string name="widget_no_tasks">No hay tareas</string>
+    <string name="organiza_tus_tareas_de_forma_simple_y_eficiente">Organiza tus tareas de forma simple y eficiente</string>
+    <string name="comenzar">Comenzar</string>
+    <string name="tu_primera_app_de_productividad">Tu primera app de productividad</string>
+    <string name="version_1_0">Versión 1.0</string>
+    <string name="mi_lista_de_tareas">Mi Lista de Tareas</string>
+    <string name="al_continuar_aceptas_nuestra_pol_tica_de_privacidad">Al continuar, aceptas nuestra Política de Privacidad</string>
+    <string name="ajustes">Ajustes</string>
+    <string name="apariencia">Apariencia</string>
+    <string name="tema_de_la_app">Tema de la app</string>
+    <string name="notificaciones">Notificaciones</string>
+    <string name="hora_de_recordatorio">Hora de recordatorio</string>
+    <string name="_09_00">09:00</string>
+    <string name="datos_y_almacenamiento">Datos y almacenamiento</string>
+    <string name="exportar_tareas">Exportar tareas</string>
+    <string name="importar_tareas">Importar tareas</string>
+    <string name="eliminar_todas_las_tareas">Eliminar todas las tareas</string>
+    <string name="informaci_n">Información</string>
+    <string name="versi_n_de_la_app">Versión de la app</string>
+    <string name="_1_0_0">1.0.0</string>
+    <string name="pol_tica_de_privacidad">Política de privacidad</string>
+</resources>
